@@ -1,4 +1,4 @@
-﻿namespace TechTest.Api.Models.Requests
+﻿namespace TechTest.Api.Application.Payments.CreatePayment.Models
 {
     public class PaymentRequest
     {

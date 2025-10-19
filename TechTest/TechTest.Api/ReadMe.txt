@@ -25,3 +25,11 @@
 •	API design best practices (RESTful endpoints)
 •	Error handling and validation
 •	Unit testing (bonus points)
+
+## If I had more time
+- Improve tests (at the moment only really test the "happy path")
+- Strengthen layers: split Application/Domain/Infrastructure projects
+- Validation: add FluentValidation with a pipeline behavior so commands auto-validate
+- Mediator: replace direct handler injection with MediatR (IRequest/IRequestHandler)
+
+Thanks for considering my solution.
